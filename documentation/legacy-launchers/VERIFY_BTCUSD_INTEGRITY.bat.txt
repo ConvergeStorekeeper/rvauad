@@ -1,0 +1,12 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+@echo off
+setlocal
+cd /d "%~dp0"
+title BTCUSD Super Agent - Integrity Check
+if exist ".venv\Scripts\python.exe" (
+  ".venv\Scripts\python.exe" integrity_check.py
+) else (
+  py -3 integrity_check.py
+)
+echo.
+pause

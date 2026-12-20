@@ -1,0 +1,14 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+@echo off
+setlocal
+cd /d "%~dp0"
+title BTCUSD Super Agent - Upcoming Trade Radar
+if not exist ".venv\Scripts\python.exe" (
+  echo [SETUP] Private Python environment not found. Run SETUP_WINDOWS.bat first.
+  pause
+  exit /b 1
+)
+.venv\Scripts\python.exe view_radar.py
+set "VIEW_EXIT=%ERRORLEVEL%"
+pause
+exit /b %VIEW_EXIT%

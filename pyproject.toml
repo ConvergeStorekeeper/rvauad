@@ -1,0 +1,28 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# BTCUSD Desktop — project metadata and tool configuration (Round 74).
+# The application is NOT installed as a package: it runs from this folder
+# via RUN_BTCUSD.bat. This file exists so editors, linters and CI share
+# one configuration, and so the project version has a standard home that
+# mirrors application/engine/_version.py (the runtime source of truth —
+# scripts/build_release.py fails if the two ever disagree).
+
+[project]
+name = "btcusd-desktop"
+version = "3.9.102"
+description = "BTCUSD research, paper-trading and guarded DEMO execution desktop terminal for MetaTrader 5"
+readme = "README.md"
+license = { text = "Apache-2.0" }  # Copyright 2026 Haseem Ajaz; see LICENSE
+requires-python = ">=3.12,<3.13"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 120
+
+[tool.ruff.lint]
+# Conservative starter set: syntax errors and undefined names only.
+# Widen deliberately; do not mass-reformat the engine to satisfy style rules.
+select = ["E9", "F", "B904", "B905", "B007"]
+
+[tool.unittest]
+# Documented for humans and CI; unittest itself reads no config.
+# Run:  python -m unittest discover -s application/engine/tests -p "test_*.py"

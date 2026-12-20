@@ -1,0 +1,27 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+.runtime/
+dist/
+*.zip
+__pycache__/
+*.pyc
+*.py[cod]
+.venv/
+venv/
+data/
+logs/
+*.db
+*.sqlite3
+*.jsonl
+demo-risk-*.json
+last-good-workspace.json
+latest_*.json
+public_market_cache.json
+.ruff_cache/
+*.log
+.env
+config.local.json
+backtest_results.json
+backtest_run_history.json
+
+*.lock
+.coverage

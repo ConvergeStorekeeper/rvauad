@@ -1,0 +1,4 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+@echo off
+title BTCUSD Chart Studio
+start "" "http://localhost:5000/terminal"
